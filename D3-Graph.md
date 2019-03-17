@@ -1,5 +1,5 @@
-# D3 force
-https://github.com/d3/d3-force
+* The tool we use
+D3 force [https://github.com/d3/d3-force]
 
 * Installing
 
